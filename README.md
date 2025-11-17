@@ -1,6 +1,6 @@
 # Hotel Management System
 
-A full-stack web application built with Java, Spring Boot, PostgreSQL, and React.js for managing hotel operations, including room booking and management functionalities.
+A full-stack web application built with Java, Spring Boot, PostgreSQL, and React.js for managing hotel operations, including room booking and management functionalities. 
 
 ## Features
 
